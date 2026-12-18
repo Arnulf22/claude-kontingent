@@ -1,0 +1,1 @@
+{ "name": "kontingent", "version": "0.1.0", "description": "Zeigt 5-Stunden- und Wochen-Kontingent per Klick in der Fußzeile unter dem Eingabefeld", "types": "./types/index.d.ts" }
